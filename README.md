@@ -1,0 +1,2 @@
+# servier.kurd
+xzmatkrdni kurdistan
